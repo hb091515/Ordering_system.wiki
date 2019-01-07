@@ -10,5 +10,8 @@
 - [Closing issues using keywords](https://help.github.com/articles/closing-issues-using-keywords/)
 
 
+## 程式碼注解
+- `ToDo` 標示待實作的地方； `Fixme` 標示要修正的地方。參考 [TODO Comments](https://www.jetbrains.com/help/idea/using-todo.html)
+
 # 開發技術
 [開發技術整理](https://github.com/hb091515/Ordering_system/wiki/%E9%96%8B%E7%99%BC%E6%8A%80%E8%A1%93)
